@@ -35,8 +35,8 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 
 <div align="center">
 
-| 📋 18 | 🎯 50 | 💻 2+ | 🎓 3/4 |
-|:---:|:---:|:---:|:---:|
+|        📋 18        |         🎯 50          |         💻 2+          |      🎓 3/4       |
+| :-----------------: | :--------------------: | :--------------------: | :---------------: |
 | Informes publicados | Hallazgos documentados | Años de desarrollo web | Año de la carrera |
 
 </div>
@@ -105,10 +105,10 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Logro | Detalle | Fecha |
-|:---|:---|:---:|
-| 🏁 **CTF CiberX ft. SaltaCyberClub** | 7.º puesto en el ranking final con el equipo **Exploitados** · 2000 pts · 13 retos resueltos · *first blood* en «AmigBot» | `11/2026` |
-| 🎓 **Seminario de Prácticas de Seguridad Informática** | 4/4 trabajos prácticos (NovaPay) con nota 10 | `2026` |
+| Logro                                                  | Detalle                                                                                                                   |   Fecha   |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------ | :-------: |
+| 🏁 **CTF CiberX ft. SaltaCyberClub**                   | 7.º puesto en el ranking final con el equipo **Exploitados** · 2000 pts · 13 retos resueltos · _first blood_ en «AmigBot» | `11/2026` |
+| 🎓 **Seminario de Prácticas de Seguridad Informática** | 4/4 trabajos prácticos (NovaPay) con nota 10                                                                              |  `2026`   |
 
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7528614388388302849/"><img src="https://img.shields.io/badge/Ver_post-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Ver post en LinkedIn"/></a>
 
@@ -120,8 +120,8 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Puesto | Organización | Período | Stack |
-|:---|:---|:---:|:---|
+| Puesto            | Organización                          |       Período       | Stack                 |
+| :---------------- | :------------------------------------ | :-----------------: | :-------------------- |
 | Desarrollador Web | Municipalidad de Salsipuedes, Córdoba | `12/2023 – 02/2026` | PHP · Laravel · MySQL |
 
 </div>
@@ -136,10 +136,10 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Título | Institución | Período | Estado |
-|:---|:---|:---:|:---:|
-| Lic. en Seguridad Informática | Universidad Siglo 21 | `2024 – presente` | 3.er año de 4 |
-| Ingeniería en Sistemas | Universidad Tecnológica Nacional (UTN) | `2021 – 2023` | 2 años cursados |
+| Título                        | Institución                            |      Período      |     Estado      |
+| :---------------------------- | :------------------------------------- | :---------------: | :-------------: |
+| Lic. en Seguridad Informática | Universidad Siglo 21                   | `2024 – presente` |  3.er año de 4  |
+| Ingeniería en Sistemas        | Universidad Tecnológica Nacional (UTN) |   `2021 – 2023`   | 2 años cursados |
 
 </div>
 
@@ -235,10 +235,6 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 <div align="center">
 
 <sub><i>"No te rindas aunque caigas o estés perdiendo, nunca te rindas, supera tus límites y te abrirás camino."</i> — Yami Sukehiro</sub>
-
-<br/><br/>
-
-Hecho con muchas horas de terminal por [**@NiettoFrann**](https://github.com/NiettoFrann)
 
 <img src="https://img.shields.io/badge/pensar%20como%20atacante%2C%20actuar%20como%20defensor-D61C4E?style=flat-square&labelColor=0B0B0F" alt="Pensar como atacante, actuar como defensor"/>
 
