@@ -1,4 +1,4 @@
-<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Valentín Nieto — desarrollador con mentalidad ofensiva">
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Valentín Francisco Nieto — desarrollador con mentalidad ofensiva">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050307"/>
@@ -47,7 +47,7 @@
   <text x="140" y="180" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="22" font-weight="600" fill="#E8E6E3">&gt;_</text>
 
   <!-- wordmark -->
-  <text x="235" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1" fill="#E8E6E3">Valentín Nieto</text>
+  <text x="235" y="172" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.5" fill="#E8E6E3">Valentín Francisco Nieto</text>
   <text x="237" y="206" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15" letter-spacing="6" fill="#8A8A99">PENTESTING · SOC · DEV</text>
   <text x="237" y="241" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="18" fill="#D61C4E"># desarrollador con mentalidad ofensiva<tspan fill="#E8E6E3">_</tspan></text>
 

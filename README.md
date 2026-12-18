@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/branding/banner.svg" alt="Valentín Nieto — Pentesting · SOC · Dev" width="100%"/>
+<img src="assets/branding/banner.svg" alt="Valentín Francisco Nieto — Pentesting · SOC · Dev" width="100%"/>
 
 <br/>
 
