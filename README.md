@@ -45,7 +45,6 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 
 - 🧪 Informes de pentest sobre máquinas retiradas de **Hack The Box** en [hacker-odyssey](https://github.com/NiettoFrann/hacker-odyssey)
 - 🐳 Expansión de los labs en Docker de [HELIX Corp](https://github.com/NiettoFrann/helix-corporation)
-- 🏁 Compitiendo en CTFs con mi equipo **Exploitados**
 - 🐍 Scripting de seguridad en **Bash** y **Python**
 
 <img src="assets/branding/divider.svg" alt="" width="100%"/>
