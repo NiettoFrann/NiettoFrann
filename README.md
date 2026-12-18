@@ -124,13 +124,13 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 
 </div>
 
-### 📜 Certificaciones
+### 📜 Cursos y certificados
 
 <div align="center">
 <table>
 <thead>
 <tr>
-<th align="left">Certificación</th>
+<th align="left">Curso</th>
 <th align="center">Emisor</th>
 <th align="center">Año</th>
 </tr>
@@ -174,7 +174,7 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 </tbody>
 </table>
 
-<a href="https://niettofran.dev/certificates"><img src="https://img.shields.io/badge/Ver_todas_en_el_portfolio-%E2%86%92-D61C4E?style=for-the-badge&labelColor=0B0B0F" alt="Ver todas las certificaciones"/></a>
+<a href="https://niettofran.dev/certificates"><img src="https://img.shields.io/badge/Ver_todos_en_el_portfolio-%E2%86%92-D61C4E?style=for-the-badge&labelColor=0B0B0F" alt="Ver todos los cursos y certificados"/></a>
 
 </div>
 
