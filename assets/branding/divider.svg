@@ -1,0 +1,18 @@
+<svg width="1000" height="28" viewBox="0 0 1000 28" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A2A3A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#2A2A3A" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A2A3A" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2A2A3A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="14" x2="455" y2="14" stroke="url(#fadeL)" stroke-width="1"/>
+  <line x1="545" y1="14" x2="1000" y2="14" stroke="url(#fadeR)" stroke-width="1"/>
+  <line x1="470" y1="14" x2="482" y2="14" stroke="#2A2A3A" stroke-width="1"/>
+  <line x1="518" y1="14" x2="530" y2="14" stroke="#2A2A3A" stroke-width="1"/>
+  <polygon points="500,4 510,14 500,24 490,14" fill="none" stroke="#D61C4E" stroke-width="1.5"/>
+  <circle cx="500" cy="14" r="2.4" fill="#740EE0"/>
+</svg>

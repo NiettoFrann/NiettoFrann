@@ -1,0 +1,55 @@
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Valentín Nieto — desarrollador con mentalidad ofensiva">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050307"/>
+      <stop offset="100%" stop-color="#140a1f"/>
+    </linearGradient>
+    <radialGradient id="glowRed" cx="12%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#D61C4E" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#D61C4E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="92%" cy="96%" r="60%">
+      <stop offset="0%" stop-color="#740EE0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#740EE0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D61C4E"/>
+      <stop offset="100%" stop-color="#740EE0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="neonGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#bgGrad)" stroke="#2A2A3A"/>
+  <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#glowRed)"/>
+  <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#glowPurple)"/>
+
+  <!-- title bar -->
+  <line x1="1" y1="54" x2="999" y2="54" stroke="#2A2A3A"/>
+  <circle cx="40" cy="28" r="6" fill="#D61C4E"/>
+  <circle cx="64" cy="28" r="6" fill="#740EE0"/>
+  <circle cx="88" cy="28" r="6" fill="#4A4A58"/>
+  <text x="112" y="33" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#8A8A99">niettofran@portfolio: ~/curriculum.sh</text>
+
+  <!-- hexagon mark -->
+  <g filter="url(#neonGlow)">
+    <polygon points="186,172 163,212 117,212 94,172 117,132 163,132" fill="none" stroke="url(#hexGrad)" stroke-width="2.5"/>
+  </g>
+  <text x="140" y="180" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="22" font-weight="600" fill="#E8E6E3">&gt;_</text>
+
+  <!-- wordmark -->
+  <text x="235" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1" fill="#E8E6E3">Valentín Nieto</text>
+  <text x="237" y="206" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="15" letter-spacing="6" fill="#8A8A99">PENTESTING · SOC · DEV</text>
+  <text x="237" y="241" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="18" fill="#D61C4E"># desarrollador con mentalidad ofensiva<tspan fill="#E8E6E3">_</tspan></text>
+
+  <text x="960" y="282" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#52526a">niettofran.dev</text>
+</svg>
