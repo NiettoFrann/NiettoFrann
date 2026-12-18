@@ -1,0 +1,38 @@
+<svg width="1000" height="176" viewBox="0 0 1000 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experiencia: Desarrollador web en la Municipalidad de Salsipuedes">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0a14"/>
+      <stop offset="100%" stop-color="#140f1e"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+</defs>
+
+  <rect x="0.5" y="10.5" width="999" height="83" rx="14" fill="url(#cardGrad)" stroke="#2A2A3A" stroke-width="1.2"/>
+  <rect x="0" y="20.0" width="4" height="64" rx="2" fill="#740EE0"/>
+  <rect x="22" y="30.0" width="44" height="44" rx="11" fill="#0b0712" stroke="#740EE0" stroke-opacity="0.5" stroke-width="1.3"/>
+  <path d="M 44.0,41.0 L 55.0,52.0 L 44.0,63.0 L 33.0,52.0 Z" fill="none" stroke="#740EE0" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
+  <text x="88" y="43.6" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="17" font-weight="700" fill="#E8E6E3">Desarrollador Web</text>
+  <text x="88" y="67.1" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#9a97ab">Municipalidad de Salsipuedes, Córdoba · PHP · Laravel · MySQL</text>
+  <rect x="894.7" y="39.0" width="81.3" height="26" rx="13.0" fill="#0b0712" stroke="#740EE0" stroke-opacity="0.55" stroke-width="1.2"/>
+<text x="935.4" y="56.4" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" letter-spacing="0.4" fill="#740EE0">'23–'26</text>
+
+
+  <rect x="10.5" y="108.5" width="316.3" height="57" rx="12" fill="url(#cardGrad)" stroke="#2A2A3A" stroke-width="1.1"/>
+  <circle cx="30.0" cy="137.0" r="4" fill="#3DF57E" filter="url(#glow)"/>
+  <text x="44.0" y="132.4" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#E8E6E3">Salud</text>
+  <text x="44.0" y="149.8" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" fill="#9a97ab">Seguimiento de dengue y zoonosis</text>
+
+  <rect x="341.8" y="108.5" width="316.3" height="57" rx="12" fill="url(#cardGrad)" stroke="#2A2A3A" stroke-width="1.1"/>
+  <circle cx="361.3" cy="137.0" r="4" fill="#38BDF8" filter="url(#glow)"/>
+  <text x="375.3" y="132.4" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#E8E6E3">Agua y Saneamiento</text>
+  <text x="375.3" y="149.8" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" fill="#9a97ab">Mediciones + app de campo</text>
+
+  <rect x="673.2" y="108.5" width="316.3" height="57" rx="12" fill="url(#cardGrad)" stroke="#2A2A3A" stroke-width="1.1"/>
+  <circle cx="692.7" cy="137.0" r="4" fill="#FFC53D" filter="url(#glow)"/>
+  <text x="706.7" y="132.4" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#E8E6E3">Administración</text>
+  <text x="706.7" y="149.8" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" fill="#9a97ab">Órdenes de compra</text>
+
+</svg>

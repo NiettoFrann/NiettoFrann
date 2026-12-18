@@ -1,0 +1,17 @@
+<svg width="775" height="44" viewBox="0 0 775 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Disponible para trabajo, Pentesting y SOC, Córdoba Argentina">
+  <defs>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="20.8" y="5.8" width="262.5" height="32.5" rx="17.0" fill="#0b0712" stroke="#2A2A3A" stroke-width="1.5"/>
+  <circle cx="41.2" cy="22.0" r="3.2" fill="#3DF57E" filter="url(#glow)"/>
+  <text x="56.4" y="26.7" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0.6" fill="#3DF57E">DISPONIBLE PARA TRABAJO</text>
+  <rect x="302.8" y="5.8" width="203.5" height="32.5" rx="17.0" fill="#0b0712" stroke="#2A2A3A" stroke-width="1.5"/>
+  <circle cx="323.2" cy="22.0" r="3.2" fill="#D61C4E" filter="url(#glow)"/>
+  <text x="338.4" y="26.7" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0.6" fill="#D61C4E">PENTESTING · SOC</text>
+  <rect x="525.8" y="5.8" width="228.5" height="32.5" rx="17.0" fill="#0b0712" stroke="#2A2A3A" stroke-width="1.5"/>
+  <circle cx="546.2" cy="22.0" r="3.2" fill="#740EE0" filter="url(#glow)"/>
+  <text x="561.4" y="26.7" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="0.6" fill="#740EE0">CÓRDOBA, AR · GMT-3</text>
+</svg>

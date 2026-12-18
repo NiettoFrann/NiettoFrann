@@ -1,0 +1,28 @@
+<svg width="1000" height="92" viewBox="0 0 1000 92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="18 informes publicados, 50 hallazgos documentados, 2 o más años de desarrollo web, 3 de 4 años de la carrera">
+  <defs>
+    <linearGradient id="tileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0712"/>
+      <stop offset="100%" stop-color="#140a1f"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="19.5" y="0.5" width="229.0" height="91" rx="14" fill="url(#tileGrad)" stroke="#2A2A3A" stroke-width="1.2"/>
+  <rect x="39.0" y="0" width="190.0" height="3" rx="1.5" fill="#D61C4E" filter="url(#glow)"/>
+  <text x="134.0" y="47.8" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="30" font-weight="800" fill="#D61C4E">18</text>
+  <text x="134.0" y="73.6" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#9a97ab">Informes publicados</text>
+  <rect x="263.5" y="0.5" width="229.0" height="91" rx="14" fill="url(#tileGrad)" stroke="#2A2A3A" stroke-width="1.2"/>
+  <rect x="283.0" y="0" width="190.0" height="3" rx="1.5" fill="#A565F6" filter="url(#glow)"/>
+  <text x="378.0" y="47.8" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="30" font-weight="800" fill="#A565F6">50</text>
+  <text x="378.0" y="73.6" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#9a97ab">Hallazgos documentados</text>
+  <rect x="507.5" y="0.5" width="229.0" height="91" rx="14" fill="url(#tileGrad)" stroke="#2A2A3A" stroke-width="1.2"/>
+  <rect x="527.0" y="0" width="190.0" height="3" rx="1.5" fill="#38BDF8" filter="url(#glow)"/>
+  <text x="622.0" y="47.8" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="30" font-weight="800" fill="#38BDF8">2+</text>
+  <text x="622.0" y="73.6" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#9a97ab">Años de desarrollo web</text>
+  <rect x="751.5" y="0.5" width="229.0" height="91" rx="14" fill="url(#tileGrad)" stroke="#2A2A3A" stroke-width="1.2"/>
+  <rect x="771.0" y="0" width="190.0" height="3" rx="1.5" fill="#3DF57E" filter="url(#glow)"/>
+  <text x="866.0" y="47.8" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="30" font-weight="800" fill="#3DF57E">3/4</text>
+  <text x="866.0" y="73.6" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#9a97ab">Año de la carrera</text>
+</svg>

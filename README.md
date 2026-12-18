@@ -4,10 +4,10 @@
 
 <br/>
 
-![Estado](https://img.shields.io/badge/ESTADO-DISPONIBLE%20PARA%20TRABAJO-3DF57E?style=for-the-badge&labelColor=0B0B0F)
-![Rol](https://img.shields.io/badge/ROL-PENTESTING%20%C2%B7%20SOC-D61C4E?style=for-the-badge&labelColor=0B0B0F)
-![Ubicación](https://img.shields.io/badge/UBICACI%C3%93N-C%C3%B3rdoba%2C%20AR-740EE0?style=for-the-badge&labelColor=0B0B0F)
+<img src="assets/badges/status.svg" alt="Disponible para trabajo · Pentesting · SOC · Córdoba, AR"/>
+
 <br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niettovale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0B0F)](https://www.linkedin.com/in/niettovale)
 [![Portfolio](https://img.shields.io/badge/Portfolio-niettofran.dev-740EE0?style=for-the-badge&labelColor=0B0B0F)](https://niettofran.dev)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-Perfil-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=0B0B0F)](https://app.hackthebox.com/users/3366501)
@@ -35,9 +35,7 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 
 <div align="center">
 
-|        📋 18        |         🎯 50          |         💻 2+          |      🎓 3/4       |
-| :-----------------: | :--------------------: | :--------------------: | :---------------: |
-| Informes publicados | Hallazgos documentados | Años de desarrollo web | Año de la carrera |
+<img src="assets/diagrams/stats.svg" alt="18 informes publicados · 50 hallazgos documentados · 2+ años de desarrollo web · 3/4 año de la carrera" width="100%"/>
 
 </div>
 
@@ -60,9 +58,7 @@ Estudiante de <b>3er año de la Licenciatura en Seguridad Informática</b> (Univ
 <td width="33%" align="center" valign="top">
 <br/>
 <a href="https://niettofran.dev/proyectos/hacker-odyssey"><b>📂 Hacker Odyssey</b></a>
-<br/><br/>
-Informes de pentest <b>en español</b> sobre máquinas de Hack The Box, con formato profesional: resumen ejecutivo, narrativa del ataque, hallazgos con <b>CVSS</b> y remediación.
-<br/><br/>
+<p align="justify">Informes de pentest <b>en español</b> sobre máquinas de Hack The Box, con formato profesional: resumen ejecutivo, narrativa del ataque, hallazgos con <b>CVSS</b> y remediación.</p>
 <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown"/>
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
 <img src="https://img.shields.io/badge/CVSS-D61C4E?style=flat-square" alt="CVSS"/>
@@ -73,9 +69,7 @@ Informes de pentest <b>en español</b> sobre máquinas de Hack The Box, con form
 <td width="33%" align="center" valign="top">
 <br/>
 <a href="https://niettofran.dev/proyectos/helix-corporation"><b>🧬 Helix Corporation</b></a>
-<br/><br/>
-Laboratorios vulnerables en <b>Docker</b> dentro de una historia propia: infiltrá la red de HELIX Corp junto a <i>La Mano Negra</i>, zona por zona, hasta descubrir qué es Proyecto Cero.
-<br/><br/>
+<p align="justify">Laboratorios vulnerables en <b>Docker</b> dentro de una historia propia: infiltrá la red de HELIX Corp junto a <i>La Mano Negra</i>, zona por zona, hasta descubrir qué es Proyecto Cero.</p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <br/><br/>
@@ -85,9 +79,7 @@ Laboratorios vulnerables en <b>Docker</b> dentro de una historia propia: infiltr
 <td width="33%" align="center" valign="top">
 <br/>
 <a href="https://novapay.niettofran.dev"><b>💳 NovaPay</b></a>
-<br/><br/>
-Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Seguridad Informática: análisis de riesgos, criptografía y auditoría, seguridad de redes y respuesta a incidentes de ransomware. <b>4/4 trabajos con nota 10.</b>
-<br/><br/>
+<p align="justify">Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Seguridad Informática: análisis de riesgos, criptografía y auditoría, seguridad de redes y respuesta a incidentes de ransomware. <b>4/4 trabajos con nota 10.</b></p>
 <img src="https://img.shields.io/badge/E--MARISMA-740EE0?style=flat-square" alt="E-MARISMA"/>
 <img src="https://img.shields.io/badge/Incident_Response-D61C4E?style=flat-square" alt="Incident Response"/>
 <img src="https://img.shields.io/badge/tshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="tshark"/>
@@ -105,10 +97,9 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Logro                                                  | Detalle                                                                                                                   |   Fecha   |
-| :----------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------ | :-------: |
-| 🏁 **CTF CiberX ft. SaltaCyberClub**                   | 7.º puesto en el ranking final con el equipo **Exploitados** · 2000 pts · 13 retos resueltos · _first blood_ en «AmigBot» | `11/2026` |
-| 🎓 **Seminario de Prácticas de Seguridad Informática** | 4/4 trabajos prácticos (NovaPay) con nota 10                                                                              |  `2026`   |
+<img src="assets/diagrams/logros.svg" alt="CTF CiberX ft. SaltaCyberClub: 7.º puesto con el equipo Exploitados · Seminario de Prácticas de Seguridad Informática: 4/4 con nota 10" width="100%"/>
+
+<br/>
 
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7528614388388302849/"><img src="https://img.shields.io/badge/Ver_post-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Ver post en LinkedIn"/></a>
 
@@ -120,15 +111,9 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Puesto            | Organización                          |       Período       | Stack                 |
-| :---------------- | :------------------------------------ | :-----------------: | :-------------------- |
-| Desarrollador Web | Municipalidad de Salsipuedes, Córdoba | `12/2023 – 02/2026` | PHP · Laravel · MySQL |
+<img src="assets/diagrams/experiencia.svg" alt="Desarrollador Web en la Municipalidad de Salsipuedes (PHP, Laravel, MySQL): sistemas de Salud, Agua y Saneamiento, y Administración" width="100%"/>
 
 </div>
-
-- 🩺 **Salud** — seguimiento de casos de dengue y zoonosis
-- 💧 **Agua y Saneamiento** — plataforma de mediciones con app móvil para recorridas de campo
-- 🧾 **Administración** — gestión de órdenes de compra
 
 <img src="assets/branding/divider.svg" alt="" width="100%"/>
 
@@ -136,10 +121,7 @@ Fintech ficticia usada como caso de estudio del Seminario de Prácticas de Segur
 
 <div align="center">
 
-| Título                        | Institución                            |      Período      |     Estado      |
-| :---------------------------- | :------------------------------------- | :---------------: | :-------------: |
-| Lic. en Seguridad Informática | Universidad Siglo 21                   | `2024 – presente` |  3.er año de 4  |
-| Ingeniería en Sistemas        | Universidad Tecnológica Nacional (UTN) |   `2021 – 2023`   | 2 años cursados |
+<img src="assets/diagrams/formacion.svg" alt="Licenciatura en Seguridad Informática en Universidad Siglo 21 (3.er año de 4) · Ingeniería en Sistemas en UTN (2 años cursados)" width="100%"/>
 
 </div>
 
